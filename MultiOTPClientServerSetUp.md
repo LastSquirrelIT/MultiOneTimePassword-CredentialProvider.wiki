@@ -13,11 +13,11 @@ To install multiOTP.exe on the server, extract the multiOTP archive and do the f
 
   2. Set the shared secret key you will use to encode the data between the server and the client: 
 
-    multiotp -config server-secret=MySharedSecret
+        multiotp -config server-secret=MySharedSecret
 
   3. If you want to allow the client to cache the data on its side, set the options accordingly (enable the cache and define the lifetime of the cache): 
 
-    multiotp -config server-cache-level=1 server-cache-lifetime=15552000
+        multiotp -config server-cache-level=1 server-cache-lifetime=15552000
 
 Install multiOTP.exe on the client side
 ---------------------------------------------
@@ -26,19 +26,19 @@ To install multiOTP.exe on the client, extract the multiOTP archive and do the f
 
   1. Set the shared secret key you will use to encode the data between the client and the server: 
 
-    multiotp -config server-secret=MySharedSecret
+        multiotp -config server-secret=MySharedSecret
 
   2. If you want to have cache support if allowed by the multiOTP web service, set the option accordingly: 
 
-    multiotp -config server-cache-level=1
+        multiotp -config server-cache-level=1
 
   3. Define the timeout after which you will switch to the next server(s) and finally locally: 
 
-    multiotp -config server-timeout=3
+        multiotp -config server-timeout=3
 
   4. Last but not least, define the server(s) you want to connect with: 
 
-    multiotp -config server-url=http://ip.address.of.server:8112;http://url2;http://url3
+        multiotp -config server-url=http://ip.address.of.server:8112;http://url2;http://url3
 
   5. Done :)
 

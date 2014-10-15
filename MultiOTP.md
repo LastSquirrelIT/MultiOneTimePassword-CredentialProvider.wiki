@@ -21,13 +21,13 @@ To add a user account that works with mOTP-CP do the following:
   1. Open a command line (cmd) to the directory you installed multiOTP.exe to
   2. To add a user account that uses TOTP algorithm passwords:
 
-    multiotp.exe -debug -create %USERNAME% %TOTP% %KEY% %PIN% %LENGTH% %LIVETIME%
+        multiotp.exe -debug -create %USERNAME% %TOTP% %KEY% %PIN% %LENGTH% %LIVETIME%
     
-    - %USERNAME% Use your Windows account name
-    - %KEY% should be a 160 bit HEX-key (recommended)
-    - %PIN% A 4-digit pin value. This value does not matter unless you create an account with the option -prefix-pin.
-    - %LENGTH% specifies the length of the generated OTPs
-    - %LIVETIME% (in TOTP-words) specifies how long each generated TOTP password is valid 
+        - %USERNAME% Use your Windows account name
+        - %KEY% should be a 160 bit HEX-key (recommended)
+        - %PIN% A 4-digit pin value. This value does not matter unless you create an account with the option -prefix-pin.
+        - %LENGTH% specifies the length of the generated OTPs
+        - %LIVETIME% (in TOTP-words) specifies how long each generated TOTP password is valid 
    
 ###Example. 
 Windows account name is john and we dont want -prefix-pin. We choose 6-digit passwords and a live time of 30s.
@@ -70,10 +70,10 @@ Testing your configuration
   2. Let your token device produce a OTP for you
   3. Do the following:
 
-    multiotp.exe -debug %USERNAME% %GENERATED_TOKEN%
+        multiotp.exe -debug %USERNAME% %GENERATED_TOKEN%
 
   4. The result should be something like:
 
-    0 OK: Token accepted
+        0 OK: Token accepted
 
   5. Now you are ready to install mOTP-CP

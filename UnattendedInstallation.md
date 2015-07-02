@@ -14,7 +14,7 @@ The MSI installer package provides switches to predefine the values to be used d
 
 You can deploy the software along side with, e.g. a Batch file including the following:
 
-    msiexec /qb /i MultiOTPSetup.msi PATH_TO_MULTIOTP=C:\path\to\multiotp TIMEOUT=10 ADDLOCAL=[MainInstall | InstallAsDefault | VCRedist]
+    msiexec /qb /i MultiOTPSetup.msi PATH=C:\path\to\multiotp TIMEOUT=10 ADDLOCAL=[MainInstall | InstallAsDefault | VCRedist]
 
 
 This will install mOTP-CP, configure the multiOTP.exe's path to C:\path\to\multiotp and the timout to be 10 seconds. There will almost no user interface be shown (/qb).

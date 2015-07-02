@@ -24,4 +24,4 @@ The ADDLOCAL-switch tells the installer wich components to include. Adding "Inst
 Further information
 -----------------------
 
-For more information about the command-line switches of msiexec see [this MS TechNet article](ttp://technet.microsoft.com/es-es/library/bb490936(en-us).aspx).
+For more information about the command-line switches of msiexec see [this MS TechNet article](http://technet.microsoft.com/es-es/library/bb490936(en-us).aspx).

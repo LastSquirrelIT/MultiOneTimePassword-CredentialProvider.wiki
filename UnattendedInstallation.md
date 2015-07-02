@@ -8,7 +8,8 @@ Install mOTP-CP unattended
 ----------------------------------
 
 The MSI installer package provides switches to predefine the values to be used during installation:
- - PATH_TO_MULTIOTP defines the path multiOTP.exe is installed to
+ - PATH defines the path multiOTP.exe is installed to
+ - LOGIN_TEXT defines the default welcome text (default is "MultiOTP Login")
  - TIMEOUT defines a maximum timout that is used while communicating with multiOTP.exe
 
 You can deploy the software along side with, e.g. a Batch file including the following:

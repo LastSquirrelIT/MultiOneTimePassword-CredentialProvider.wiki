@@ -30,9 +30,10 @@ To add a user account that works with mOTP-CP do the following:
         - %LIVETIME% (in TOTP-words) specifies how long each generated TOTP password is valid 
    
 ###Example. 
-Windows account name is john and we dont want -prefix-pin. We choose 6-digit passwords and a live time of 30s.
+Windows account name is john and we dont want to use a prefix pin. We choose 6-digit passwords and a live time of 30s.
 
-    multiotp.exe -debug -create john TOTP 56821bac24fbd234339356821bac24fbd2343393 4455 6 30
+    multiotp.exe -debug -create john TOTP 56821bac24fbd234339356821bac24fbd2343393 4455 6 30 
+    multiotp.exe -debug -set john pin=
 
  - I recommend to use the -debug option. If not provided you won't see any output from multiotp.exe
  - The example creates a user john, using TOTP as algorithm that produces 6-digit TOTP passwords which are valid for 30 seconds
